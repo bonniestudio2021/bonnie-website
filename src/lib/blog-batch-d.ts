@@ -10,9 +10,12 @@ const cta = {
 };
 
 const lineCta = `
-  <div style="background:#f0faf4; border:1px solid #c3e6d0; border-radius:12px; padding:16px 20px; margin:28px 0;">
-    <p style="font-weight:bold; color:#2d6a4f; margin:0 0 6px 0; font-size:0.95em;">💡 Bonnie 好友優惠</p>
-    <p style="color:#40916c; font-size:0.88em; margin:0; line-height:1.6;">如果你正在考慮補充男性保健食品，Bonnie 在 LINE 官方帳號有為好友整理保健資訊與限定優惠，歡迎<a href="https://lin.ee/M93vttj" style="color:#1b4332; font-weight:bold; text-decoration:underline;">加入查看</a>。</p>
+  <div style="background:linear-gradient(135deg,#f0faf4,#e2f5ea); border:2px solid #06C755; border-radius:14px; padding:20px 24px; margin:36px 0; display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
+    <div style="flex:1; min-width:180px;">
+      <p style="font-weight:bold; color:#1a1a1a; margin:0 0 5px 0; font-size:1em;">🎁 Bonnie LINE 好友專屬優惠</p>
+      <p style="color:#444; font-size:0.88em; margin:0; line-height:1.6;">有在考慮保健食品？Bonnie 在 LINE 官方有整理好友限定優惠與保健資訊，直接點進去看看。</p>
+    </div>
+    <a href="https://lin.ee/M93vttj" target="_blank" rel="noopener noreferrer" style="background:#06C755; color:#fff; font-weight:bold; font-size:0.95em; padding:12px 22px; border-radius:10px; text-decoration:none; white-space:nowrap; display:inline-block; flex-shrink:0;">加入 LINE 看優惠 →</a>
   </div>`;
 
 export const batchD: BlogPost[] = [
