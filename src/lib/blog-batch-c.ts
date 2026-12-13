@@ -9,6 +9,12 @@ const cta = {
   variant: "line" as const,
 };
 
+const lineCta = `
+  <div style="background:#f0faf4; border:1px solid #c3e6d0; border-radius:12px; padding:16px 20px; margin:28px 0;">
+    <p style="font-weight:bold; color:#2d6a4f; margin:0 0 6px 0; font-size:0.95em;">💡 Bonnie 好友優惠</p>
+    <p style="color:#40916c; font-size:0.88em; margin:0; line-height:1.6;">如果你正在考慮補充男性保健食品，Bonnie 在 LINE 官方帳號有為好友整理保健資訊與限定優惠，歡迎<a href="https://lin.ee/M93vttj" style="color:#1b4332; font-weight:bold; text-decoration:underline;">加入查看</a>。</p>
+  </div>`;
+
 export const batchC: BlogPost[] = [
   {
     slug: "running-cycling-recovery",
@@ -902,6 +908,8 @@ export const batchC: BlogPost[] = [
       <p>打個比方：你在一條堵塞的水管裡加了很好的清潔劑，但管子本身還是塞著的，清潔劑的效果就大打折扣。你需要先把管子疏通，然後再用清潔劑去維護。</p>
       <p>在 Bonnie Studio，有些客人是吃了一陣子瑪卡之後來做抓龍筋的。他們的回饋是：「吃瑪卡的感覺好像突然變明顯了。」這很合理——鼠蹊部的循環被疏通之後，血液能更有效地把營養物質送達該去的地方，瑪卡裡的活性成分自然就能發揮更好的效果。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <h3 id="faq1">Q1：瑪卡吃多久可以停？</h3>
       <p>瑪卡不是藥，不需要「療程」的概念。如果你覺得吃了有幫助，可以長期吃。如果想停也沒有戒斷的問題，隨時可以停。不過停了之後效果也會慢慢消退。</p>
@@ -1019,6 +1027,8 @@ export const batchC: BlogPost[] = [
       <p>鋅是幫你從「營養層面」打好底子。但男性的下半身健康不只是營養的問題——循環順不順暢、筋膜有沒有沾黏、肌肉有沒有緊繃，這些都是影響因素。</p>
       <p>你可以想像一個生態系統：鋅提供了生產力（幫助睪固酮合成、支持免疫和修復），而良好的血液循環提供了運輸網路（把營養送到該去的地方、把廢物帶走）。兩者缺一不可。</p>
       <p>在 Bonnie Studio 的客人中，有些人同時在注意飲食營養和定期做抓龍筋保養。他們的恢復和改善速度，明顯比只做其中一樣的人快。這不是什麼高深的道理——內在營養充足 + 外在循環暢通，身體自然能在最好的狀態運作。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <h3 id="faq1">Q1：吃鋅會不會長痘痘？</h3>

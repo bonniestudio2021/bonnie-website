@@ -9,6 +9,12 @@ const cta = {
   variant: "line" as const,
 };
 
+const lineCta = `
+  <div style="background:#f0faf4; border:1px solid #c3e6d0; border-radius:12px; padding:16px 20px; margin:28px 0;">
+    <p style="font-weight:bold; color:#2d6a4f; margin:0 0 6px 0; font-size:0.95em;">💡 Bonnie 好友優惠</p>
+    <p style="color:#40916c; font-size:0.88em; margin:0; line-height:1.6;">如果你正在考慮補充男性保健食品，Bonnie 在 LINE 官方帳號有為好友整理保健資訊與限定優惠，歡迎<a href="https://lin.ee/M93vttj" style="color:#1b4332; font-weight:bold; text-decoration:underline;">加入查看</a>。</p>
+  </div>`;
+
 export const batchE: BlogPost[] = [
   {
     slug: "supplement-buying-guide",
@@ -93,6 +99,8 @@ export const batchE: BlogPost[] = [
         <li>給身體時間，也要懂得停損</li>
       </ol>
       <p>用這五個原則去篩選，你至少可以避掉八成的冤枉錢。把錢花在真正有幫助的地方，才是聰明的保養方式。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -204,6 +212,8 @@ export const batchE: BlogPost[] = [
       <p>任何保健食品都有它的極限。如果你飲食不均衡、長期熬夜、缺乏運動、壓力破表，吃再多的蝦紅素和 CoQ10 也補不回來。保健食品是幫你「加分」的，不是幫你「還債」的。</p>
       <p>同樣的道理，下半身循環如果已經出了問題，光靠吃的也很難完全解決。鼠蹊部的筋膜沾黏、肌肉緊繃這些物理性的問題，需要物理性的方法來處理。像抓龍筋這樣針對鼠蹊部做深層疏通的按摩，搭配適當的營養補充，才是內外兼顧的完整保養方式。</p>
       <p>記住，身體是一個整體。內服、外調、生活習慣三管齊下，效果才會最好。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -348,6 +358,8 @@ export const batchE: BlogPost[] = [
       <p>很多長期久坐的男性，骨盆腔的循環都不太好，鼠蹊部的筋膜也因為缺乏活動而緊繃。這時候像抓龍筋這樣專門針對鼠蹊部做疏通的按摩，就能幫助打通循環的「最後一哩路」。</p>
       <p>吃好油養好腺，再把循環顧好，攝護腺保健才算完整。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: 鋸棕櫚和南瓜籽油可以一起吃嗎？</h3>
@@ -471,6 +483,8 @@ export const batchE: BlogPost[] = [
       <p>而且有一個很多男生忽略的面向：下半身循環的物理性保養。你鼠蹊部的筋膜和肌群如果因為久坐而緊繃、沾黏，吃再多的精胺酸也很難讓血液順利到達該去的地方。定期做像抓龍筋這樣專門針對鼠蹊部的保健按摩，把「通道」打開，你吃進去的營養才能真正發揮作用。</p>
       <p>內服外調一起來，保養才完整。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: 20 歲的人需要吃保健食品嗎？</h3>
@@ -579,6 +593,8 @@ export const batchE: BlogPost[] = [
         <li><strong>觀察身體的變化</strong>：持續 2-3 個月，你應該會感覺到明顯的不同。</li>
       </ol>
       <p>保養不需要一步到位，重要的是開始，然後堅持。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -743,6 +759,8 @@ export const batchE: BlogPost[] = [
       <p>保健食品是保養的一環，但不是全部。飲食、運動、睡眠這些基本功要顧好，保健食品才能發揮它的輔助作用。</p>
       <p>而且不要忘了，下半身的循環問題很多時候需要物理性的處理。你的鼠蹊部筋膜緊繃、肌肉沾黏，光靠吃的效果有限。定期做抓龍筋這樣專門針對鼠蹊部的保健按摩，把循環打通，搭配正確的營養補充，才是完整的男性保養策略。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: 保健食品可以配茶或咖啡吞嗎？</h3>
@@ -877,6 +895,8 @@ export const batchE: BlogPost[] = [
       <p>抓龍筋專門處理的就是這個區域。透過深層的手法把鼠蹊部的筋膜鬆開、把沾黏的組織分離，讓被壓迫的血管恢復暢通。很多客人做完的回饋都是「整個下半身暖起來了」——那就是循環被打開的感覺。</p>
       <p>了解自己目前的硬度等級，然後對症處理。不管是調整生活習慣、補充營養、還是做物理性的循環保養，重點是要有意識地去做些什麼。硬度不是天注定的，它是可以改善的。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: EHS 硬度量表可以自己測嗎？</h3>
@@ -978,6 +998,8 @@ export const batchE: BlogPost[] = [
         <li>定期做下半身循環保養，把鼠蹊部的「通道」打開</li>
       </ol>
       <p>給自己時間，不要期待一夜之間變成「馬拉松選手」。但如果你持續做這些事，幾個月後回頭看，一定會有明顯的進步。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -1093,6 +1115,8 @@ export const batchE: BlogPost[] = [
       </ul>
       <p>看泌尿科不丟臉。早洩是非常常見的問題，泌尿科醫師每天都在處理。而且現在的治療方法很成熟，大部分人都能得到明顯的改善。不要因為不好意思就一直拖著，白白影響了生活品質。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: 早洩可以完全治好嗎？</h3>
@@ -1206,6 +1230,8 @@ export const batchE: BlogPost[] = [
       </ul>
       <p>遲射跟早洩一樣，都是可以改善的。不要因為「這不是主流話題」就覺得自己很孤單。找到原因、用對方法，你會看到改變。</p>
 
+      ${lineCta}
+
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
       <h3>Q: 遲射跟早洩哪個比較難改善？</h3>
@@ -1312,6 +1338,8 @@ export const batchE: BlogPost[] = [
       <p>最後要說的是：房事後完全不累是不可能的。這是一個有體力消耗的活動，加上射精後的荷爾蒙變化，適度的疲倦和想睡是正常的。</p>
       <p>你追求的不是「事後完全不累」，而是「累的程度合理、恢復的速度夠快」。如果你能在事後放鬆一下、睡個好覺，隔天醒來精神飽滿，那就是健康的狀態。</p>
       <p>照著上面的方向去做——提升體能、補充營養、改善睡眠、疏通循環——你會發現不只是房事後的恢復變快了，整個人的精力和活力都會上一個層次。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -1425,6 +1453,8 @@ export const batchE: BlogPost[] = [
       <p>如果你的硬度、持久度、慾望同時在走下坡，不要急著用「老了」來解釋一切。先檢視一下你的生活方式——是不是太久沒運動了？是不是每天坐太久了？鼠蹊部是不是已經很緊繃了？</p>
       <p>循環問題是可逆的。只要你願意動起來、吃對東西、把堵住的地方打通，很多看似「回不去」的功能都可以明顯改善。</p>
       <p>你的身體比你想像的有韌性。它只是需要你給它一點幫助。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">
@@ -1542,6 +1572,8 @@ export const batchE: BlogPost[] = [
       <p>特別是下半身循環這件事——它影響的不只是性功能，更是你整體的活力、精力、和生活品質。一個 40 歲但循環良好的男人，狀態可能比一個 30 歲但從不保養的人好很多。</p>
       <p>開始保養，不管你現在幾歲。</p>
       <p>你的身體會感謝你的。</p>
+
+      ${lineCta}
 
       <h2 id="faq">常見問題</h2>
       <div class="faq-item">

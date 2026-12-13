@@ -4,6 +4,7 @@ import { batchB } from "./blog-batch-b";
 import { batchC } from "./blog-batch-c";
 import { batchD } from "./blog-batch-d";
 import { batchE } from "./blog-batch-e";
+import { batchF } from "./blog-batch-f";
 
 export interface BlogCta {
   headline: string;
@@ -88,8 +89,8 @@ const internalLinks: [string, string][] = [
   ["B 群", "vitamin-b-energy"],
   ["茄紅素", "lycopene-prostate"],
   ["番茄紅素", "lycopene-prostate"],
-  ["透納葉", "damiana-herb"],
-  ["達米阿那", "damiana-herb"],
+  ["透納葉", "damiana-mens-health"],
+  ["達米阿那", "damiana-mens-health"],
   ["鋸棕櫚", "saw-palmetto-guide"],
   ["蠔精", "oyster-extract"],
   ["牡蠣精", "oyster-extract"],
@@ -106,6 +107,11 @@ const internalLinks: [string, string][] = [
   ["輔酶Q10", "astaxanthin-q10-dhea"],
   ["Q10", "astaxanthin-q10-dhea"],
   ["DHEA", "astaxanthin-q10-dhea"],
+  ["南非醉茄", "ashwagandha-mens-health"],
+  ["Ashwagandha", "ashwagandha-mens-health"],
+  ["蜆精", "clam-extract-mens-health"],
+  ["黃金蜆", "clam-extract-mens-health"],
+  ["蜆仔精", "clam-extract-mens-health"],
 
   // 保健食品 — 綜合指南
   ["保健食品怎麼挑", "supplement-buying-guide"],
@@ -173,7 +179,7 @@ function addInternalLinks(content: string, currentSlug: string): string {
   return result;
 }
 
-const rawPosts: BlogPost[] = [...newPosts, ...batchA, ...batchB, ...batchC, ...batchD, ...batchE];
+const rawPosts: BlogPost[] = [...newPosts, ...batchA, ...batchB, ...batchC, ...batchD, ...batchE, ...batchF];
 const allPosts: BlogPost[] = rawPosts.map((p) => ({
   ...p,
   content: addInternalLinks(p.content, p.slug),
